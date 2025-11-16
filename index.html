@@ -19,10 +19,10 @@
           <img src="logo.png" alt="Logo with a message icon" />
           <h1>Today I Learned!</h1>
         </div>
-        <button class="btn btn-large">Share a fact</button>
+        <button class="btn btn-large btn-open">Share a fact</button>
       </header>
 
-      <form>
+      <form class="hidden">
         <!-- <div class="div-form"> -->
         <input type="text" placeholder="Share a fact with the world..." />
         <span class="characters">200</span>
@@ -62,7 +62,7 @@
         </aside>
 
         <section>
-          <ul>
+          <ul class="fact-list">
             <li class="fact">
               <p>
                 React is being developed by Meta (formerly facebook)
@@ -77,9 +77,9 @@
                 >technology</span
               >
               <div class="vote-buttons">
-                <button>👍 21</button>
-                <button>🤯 21</button>
-                <button>⛔️ 21</button>
+                <button class="vote-up">👍 21</button>
+                <button class="vote-mind">🤯 21</button>
+                <button class="vote-dowun">⛔️ 21</button>
               </div>
             </li>
             <li class="fact">
@@ -105,5 +105,6 @@
         </section>
       </main>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>

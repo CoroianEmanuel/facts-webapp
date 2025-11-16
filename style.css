@@ -9,6 +9,10 @@ body {
   font-family: "Sono", sans-serif;
   padding: 48px 68px;
 }
+
+.hidden {
+  display: none;
+}
 /* MAIN LAYOUT */
 .container {
   max-width: 1500px;
@@ -176,6 +180,8 @@ form select {
   font-size: 18px;
   color: inherit;
   font-family: inherit;
+
+  appearance: none;
 }
 
 form input::placeholder {
